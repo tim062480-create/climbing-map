@@ -1,6 +1,6 @@
 {
  "_說明": "由 src/fetch_news.py 產生，不要手動改；只存日期、來源、標題、網址",
- "updated": "2026-11-16 16:29",
+ "updated": "2026-12-02 01:58",
  "gyms": {
   "tup-wanhua": [
    {
@@ -21,6 +21,13 @@
    }
   ],
   "tup-nangang": [
+   {
+    "date": "2026-11-25",
+    "title": "2026 原岩南港岩遊會",
+    "url": "https://tupclimbing.tw/news/activity/604",
+    "kind": "website",
+    "source": "原岩官網"
+   },
    {
     "date": "2026-11-11",
     "title": "2027原岩攀岩冬令營",
@@ -63,6 +70,27 @@
   ],
   "babo-hsinchu": [
    {
+    "date": "2026-11-22",
+    "title": "抱石技巧班Lv1 十二月週二團班",
+    "url": "https://babo.climbrock.vip/courses/117",
+    "kind": "website",
+    "source": "官網活動與課程"
+   },
+   {
+    "date": "2026-11-22",
+    "title": "抱石技巧班Lv1 十二月週四團班",
+    "url": "https://babo.climbrock.vip/courses/116",
+    "kind": "website",
+    "source": "官網活動與課程"
+   },
+   {
+    "date": "2026-11-17",
+    "title": "【幼兒課】抱石體適能課（5歲～7歲）",
+    "url": "https://babo.climbrock.vip/courses/115",
+    "kind": "website",
+    "source": "官網活動與課程"
+   },
+   {
     "date": "2026-11-03",
     "title": "秉軒教練動態班 專班給學員報名（其他人勿點選）",
     "url": "https://babo.climbrock.vip/courses/114",
@@ -94,27 +122,6 @@
     "date": "2026-10-24",
     "title": "2027兒童冬令攀岩營(1/25-1/29五日全日營)",
     "url": "https://babo.climbrock.vip/courses/110",
-    "kind": "website",
-    "source": "官網活動與課程"
-   },
-   {
-    "date": "2026-10-20",
-    "title": "抱石技巧班Lv1 十一月週三團班",
-    "url": "https://babo.climbrock.vip/courses/109",
-    "kind": "website",
-    "source": "官網活動與課程"
-   },
-   {
-    "date": "2026-10-16",
-    "title": "抱石動態調整/進階技巧課 十一月週二團班",
-    "url": "https://babo.climbrock.vip/courses/107",
-    "kind": "website",
-    "source": "官網活動與課程"
-   },
-   {
-    "date": "2026-10-16",
-    "title": "抱石技巧班Lv2 十一月周三 兩人小班",
-    "url": "https://babo.climbrock.vip/courses/103",
     "kind": "website",
     "source": "官網活動與課程"
    }
