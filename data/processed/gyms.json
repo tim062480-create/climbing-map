@@ -1,8 +1,8 @@
 {
  "_說明": "由 src/enrich.py 產生，不要手動改；要改資料請改 data/manual/gyms_seed.json 或 data/raw/sources.csv",
- "generated": "2026-11-30 08:23",
+ "generated": "2026-12-07 08:17",
  "checked": "2026-10-24",
- "osm_ok": false,
+ "osm_ok": true,
  "sources": {
   "S01": {
    "title": "Twosevenths：Taiwan's Best Climbing Gyms（26 間）",
@@ -572,7 +572,14 @@
      "opening_hours": "Mo-Th 10:00-23:00; Fr-Su 09:00-21:00",
      "phone": "+886 225218233"
     },
-    "dist_to_address_m": 506
+    "dist_to_address_m": 56
+   },
+   "coord_check": {
+    "lat": 25.0564546,
+    "lng": 121.5226683,
+    "coord_source": "nominatim:road",
+    "coord_query": "臺北市中山區中山北路二段",
+    "coord_match": "中山北路二段, 民安里, 中山區, 南西商圈, 臺北市, 10412, 臺灣"
    },
    "price_min": {
     "price": 250,
@@ -1027,7 +1034,14 @@
      "phone": "+886 2 23088250",
      "website": "https://tupclimbing.tw"
     },
-    "dist_to_address_m": 60
+    "dist_to_address_m": 309
+   },
+   "coord_check": {
+    "lat": 25.0345218,
+    "lng": 121.4999759,
+    "coord_source": "nominatim:road",
+    "coord_query": "臺北市萬華區大理街",
+    "coord_match": "大理街, 富福里, 萬華區, 下崁, 臺北市, 108220, 臺灣"
    },
    "price_min": {
     "price": 320,
@@ -1269,6 +1283,13 @@
     },
     "dist_to_address_m": 90
    },
+   "coord_check": {
+    "lat": 25.1087774,
+    "lng": 121.5134959,
+    "coord_source": "nominatim:road",
+    "coord_query": "臺北市北投區文林北路",
+    "coord_match": "文林北路, 文林里, 北投區, 蘭雅, 臺北市, 112051, 臺灣"
+   },
    "price_min": {
     "price": 320,
     "item": "平日星光 20:30–23:00",
@@ -1484,8 +1505,8 @@
     "branch": "南港",
     "climb": true
    },
-   "lat": 25.053377,
-   "lng": 121.6002303,
+   "lat": 25.0537828,
+   "lng": 121.6034943,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市南港區南港路二段",
    "coord_match": "南港路二段, 東明里, 南港區, 三重埔, 臺北市, 115029, 臺灣",
@@ -1735,6 +1756,13 @@
      "sport": "climbing"
     },
     "dist_to_address_m": 42
+   },
+   "coord_check": {
+    "lat": 25.0060804,
+    "lng": 121.4864657,
+    "coord_source": "nominatim:road",
+    "coord_query": "新北市中和區立言街",
+    "coord_match": "立言街, 中原里, 中和區, 穗和, 新北市, 235017, 臺灣"
    },
    "price_min": {
     "price": 320,
@@ -2317,11 +2345,11 @@
     ],
     "climb": false
    },
-   "lat": 25.0540704,
-   "lng": 121.6137469,
+   "lat": 25.0520056,
+   "lng": 121.5984458,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市南港區市民大道八段",
-   "coord_match": "市民大道八段, 南港里, 南港區, 三重埔, 臺北市, 115002, 臺灣",
+   "coord_match": "市民大道八段, 東明里, 南港區, 潭美, 臺北市, 11573, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -2945,11 +2973,11 @@
     "branch": "大稻埕",
     "climb": false
    },
-   "lat": 25.0618103,
-   "lng": 121.5092395,
+   "lat": 25.0593569,
+   "lng": 121.509465,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市大同區迪化街一段",
-   "coord_match": "迪化街一段, 南芳里, 大同區, 大稻埕, 臺北市, 103221, 臺灣",
+   "coord_match": "迪化街一段, 大有里, 大同區, 大稻埕, 臺北市, 10347, 臺灣",
    "price_min": {
     "price": 250,
     "item": "入場（平日）",
@@ -3150,7 +3178,14 @@
      "leisure": "sports_centre",
      "sport": "climbing"
     },
-    "dist_to_address_m": 938
+    "dist_to_address_m": 188
+   },
+   "coord_check": {
+    "lat": 25.1104056,
+    "lng": 121.5305186,
+    "coord_source": "nominatim:road",
+    "coord_query": "臺北市士林區忠誠路二段",
+    "coord_match": "忠誠路二段, 三玉里, 士林區, 蘭雅, 臺北市, 11147, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -3289,11 +3324,11 @@
     "branch": "Y17",
     "climb": true
    },
-   "lat": 25.0247879,
-   "lng": 121.5055599,
+   "lat": 25.0258171,
+   "lng": 121.5050536,
    "coord_source": "nominatim:place",
    "coord_query": "臺北市青年局",
-   "coord_match": "民間劇場, 青年路, 騰雲里, 萬華區, 東園, 臺北市, 10877, 臺灣",
+   "coord_match": "信義藥局, 青年路30巷, 青年國宅, 新和里, 萬華區, 東園, 臺北市, 10877, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -3603,11 +3638,11 @@
     ],
     "climb": false
    },
-   "lat": 25.0785344,
-   "lng": 121.5701591,
+   "lat": 25.0722598,
+   "lng": 121.5807431,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市內湖區瑞光路",
-   "coord_match": "瑞光路, 港墘里, 內湖區, 臺北市, 11492, 臺灣",
+   "coord_match": "瑞光路, 寶湖里, 內湖區, 潭美, 臺北市, 114062, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -4012,11 +4047,11 @@
     ],
     "climb": false
    },
-   "lat": 25.0405741,
-   "lng": 121.4630293,
+   "lat": 25.028615,
+   "lng": 121.4214809,
    "coord_source": "nominatim:road",
    "coord_query": "新北市新莊區中正路",
-   "coord_match": "中正路, 思源里, 新莊區, 新庄(海山口), 新北市, 242015, 臺灣",
+   "coord_match": "中正路, 丹鳳里, 新莊區, 營盤, 新北市, 242092, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -4467,7 +4502,14 @@
      "leisure": "sports_centre",
      "sport": "climbing"
     },
-    "dist_to_address_m": 8
+    "dist_to_address_m": 227
+   },
+   "coord_check": {
+    "lat": 25.0197821,
+    "lng": 121.3015002,
+    "coord_source": "nominatim:road",
+    "coord_query": "桃園市桃園區新埔七街",
+    "coord_match": "新埔七街, 莊敬里, 桃園區, 桃園市, 330, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -4627,6 +4669,13 @@
      "website": "www.iclimb.com.tw"
     },
     "dist_to_address_m": 57
+   },
+   "coord_check": {
+    "lat": 24.8195605,
+    "lng": 121.0246494,
+    "coord_source": "nominatim:road",
+    "coord_query": "新竹縣竹北市成功二街",
+    "coord_match": "成功二街, 鹿場, 鹿場里, 竹北市, 新竹縣, 30264, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -4838,6 +4887,13 @@
     },
     "dist_to_address_m": 192
    },
+   "coord_check": {
+    "lat": 24.8289099,
+    "lng": 121.0295922,
+    "coord_source": "nominatim:road",
+    "coord_query": "新竹縣竹北市勝利十五街",
+    "coord_match": "勝利十五街, 田厝, 北興里, 竹北市, 新竹縣, 30543, 臺灣"
+   },
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5008,7 +5064,14 @@
      "sport": "climbing",
      "website": "https://linktr.ee/babopapak"
     },
-    "dist_to_address_m": 1998
+    "dist_to_address_m": 112
+   },
+   "coord_check": {
+    "lat": 24.802636,
+    "lng": 120.977812,
+    "coord_source": "nominatim:road",
+    "coord_query": "新竹市東區南大路",
+    "coord_match": "南大路, 公園里, 東區, 新竹市, 300, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -5145,11 +5208,11 @@
     "branch": "西屯",
     "climb": false
    },
-   "lat": 24.1990479,
-   "lng": 120.6535152,
+   "lat": 24.1853648,
+   "lng": 120.6370415,
    "coord_source": "nominatim:road",
    "coord_query": "臺中市西屯區環中路二段",
-   "coord_match": "環中路二段, 港尾里, 西屯區, 水湳經貿園區, 臺中市, 407012, 臺灣",
+   "coord_match": "環中路二段, 西墩里, 西屯區, 水湳經貿園區, 臺中市, 407110, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5437,11 +5500,11 @@
     ],
     "climb": false
    },
-   "lat": 24.1424284,
-   "lng": 120.6338892,
+   "lat": 24.1305135,
+   "lng": 120.6301049,
    "coord_source": "nominatim:road",
    "coord_query": "臺中市南屯區永春東七路",
-   "coord_match": "永春東七路, 永定里, 南屯區, 田心, 臺中市, 408474, 臺灣",
+   "coord_match": "永春東七路, 鎮平里, 南屯區, 楓樹脚, 臺中市, 408004, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5638,11 +5701,11 @@
     ],
     "climb": false
    },
-   "lat": 24.145162,
-   "lng": 120.6944444,
+   "lat": 24.1418589,
+   "lng": 120.6943029,
    "coord_source": "nominatim:road",
    "coord_query": "臺中市東區進化路",
-   "coord_match": "進化路, 東南里, 東區, 臺中市, 401, 臺灣",
+   "coord_match": "進化路, 干城里, 東區, 臺中市, 401, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5816,11 +5879,11 @@
     ],
     "climb": false
    },
-   "lat": 23.4865423,
-   "lng": 120.405562,
+   "lat": 23.4817347,
+   "lng": 120.4212021,
    "coord_source": "nominatim:road",
    "coord_query": "嘉義市西區高鐵大道",
-   "coord_match": "高鐵大道, 大溪里, 西區, 南新里, 嘉義市, 嘉義縣, 612, 臺灣",
+   "coord_match": "高鐵大道, 港坪里, 西區, 北社尾, 嘉義市, 600, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5958,6 +6021,13 @@
      "website": "https://highfun2017.com/"
     },
     "dist_to_address_m": 363
+   },
+   "coord_check": {
+    "lat": 23.0145341,
+    "lng": 120.1894238,
+    "coord_source": "nominatim:road",
+    "coord_query": "臺南市北區大和路",
+    "coord_match": "大和路, 大和里, 北區, 大港寮, 臺南市, 704, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -6847,7 +6917,14 @@
      "sport": "climbing",
      "website": "https://www.portaly.cc/jioutauclimbimg"
     },
-    "dist_to_address_m": 206
+    "dist_to_address_m": 205
+   },
+   "coord_check": {
+    "lat": 24.7509243,
+    "lng": 121.7501535,
+    "coord_source": "nominatim:road",
+    "coord_query": "宜蘭縣宜蘭市健康路三段",
+    "coord_match": "健康路三段, 民族里, 宜蘭市, 宜蘭縣, 26051, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -7356,11 +7433,11 @@
     ],
     "climb": false
    },
-   "lat": 23.9871563,
-   "lng": 121.5922603,
+   "lat": 23.9800867,
+   "lng": 121.5871968,
    "coord_source": "nominatim:road",
    "coord_query": "花蓮縣吉安鄉自強路",
-   "coord_match": "自強路, 勝利, 北昌村, 吉安鄉, 花蓮縣, 973, 臺灣",
+   "coord_match": "自強路, 勝安村, 吉安鄉, 花蓮縣, 973, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -7487,8 +7564,8 @@
     ],
     "climb": true
    },
-   "lat": 22.7741584,
-   "lng": 121.0965638,
+   "lat": 22.7745057,
+   "lng": 121.0877917,
    "coord_source": "nominatim:road",
    "coord_query": "臺東縣臺東市中興路四段",
    "coord_match": "中興路四段, 披山新村, 豐田里, 臺東市, 臺東縣, 950, 臺灣",
@@ -7656,22 +7733,6 @@
    "tags": {
     "leisure": "pitch",
     "sport": "climbing"
-   }
-  },
-  {
-   "osm": "node/5419599921",
-   "url": "https://www.openstreetmap.org/node/5419599921",
-   "name": "Decathlon",
-   "lat": 22.6332509,
-   "lng": 120.3553844,
-   "tags": {
-    "addr:city": "高雄市",
-    "addr:district": "鳳山區",
-    "addr:full": "830高雄市鳳山區文化路59號",
-    "addr:housenumber": "59",
-    "addr:street": "文化路",
-    "opening_hours": "Mo-Su 09:00-22:00",
-    "sport": "fitness;table_tennis;climbing;swimming;soccer;basketball;multi;tennis;gymnastics;equestrian;baseball;yoga;shooting;skateboard;exercise;canoe;billiards;volleyball;skiing;disc_golf"
    }
   },
   {
@@ -8202,6 +8263,22 @@
     "leisure": "sports_centre",
     "sport": "swimming;climbing;cycling;table_tennis",
     "website": "https://yilansports.com.tw/"
+   }
+  },
+  {
+   "osm": "relation/22787238",
+   "url": "https://www.openstreetmap.org/relation/22787238",
+   "name": "迪卡儂",
+   "lat": 22.6330202,
+   "lng": 120.3554472,
+   "tags": {
+    "addr:city": "高雄市",
+    "addr:district": "鳳山區",
+    "addr:full": "830高雄市鳳山區文化路59號",
+    "addr:housenumber": "59",
+    "addr:street": "文化路",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "sport": "fitness;table_tennis;climbing;swimming;soccer;basketball;multi;tennis;gymnastics;equestrian;baseball;yoga;shooting;skateboard;exercise;canoe;billiards;volleyball;skiing;disc_golf"
    }
   }
  ]
