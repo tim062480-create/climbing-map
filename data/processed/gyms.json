@@ -1,6 +1,6 @@
 {
  "_說明": "由 src/enrich.py 產生，不要手動改；要改資料請改 data/manual/gyms_seed.json 或 data/raw/sources.csv",
- "generated": "2026-12-07 08:17",
+ "generated": "2026-12-14 15:58",
  "checked": "2026-10-24",
  "osm_ok": true,
  "sources": {
@@ -572,14 +572,14 @@
      "opening_hours": "Mo-Th 10:00-23:00; Fr-Su 09:00-21:00",
      "phone": "+886 225218233"
     },
-    "dist_to_address_m": 56
+    "dist_to_address_m": 368
    },
    "coord_check": {
-    "lat": 25.0564546,
-    "lng": 121.5226683,
+    "lat": 25.0536414,
+    "lng": 121.5227443,
     "coord_source": "nominatim:road",
     "coord_query": "臺北市中山區中山北路二段",
-    "coord_match": "中山北路二段, 民安里, 中山區, 南西商圈, 臺北市, 10412, 臺灣"
+    "coord_match": "中山北路二段, 康樂里, 中山區, 南西商圈, 臺北市, 林森次分區, 10450, 臺灣"
    },
    "price_min": {
     "price": 250,
@@ -1034,14 +1034,14 @@
      "phone": "+886 2 23088250",
      "website": "https://tupclimbing.tw"
     },
-    "dist_to_address_m": 309
+    "dist_to_address_m": 60
    },
    "coord_check": {
-    "lat": 25.0345218,
-    "lng": 121.4999759,
+    "lat": 25.0340843,
+    "lng": 121.4963684,
     "coord_source": "nominatim:road",
     "coord_query": "臺北市萬華區大理街",
-    "coord_match": "大理街, 富福里, 萬華區, 下崁, 臺北市, 108220, 臺灣"
+    "coord_match": "大理街, 糖廍里, 萬華區, 下崁, 臺北市, 大理次分區, 10856, 臺灣"
    },
    "price_min": {
     "price": 320,
@@ -1288,7 +1288,7 @@
     "lng": 121.5134959,
     "coord_source": "nominatim:road",
     "coord_query": "臺北市北投區文林北路",
-    "coord_match": "文林北路, 文林里, 北投區, 蘭雅, 臺北市, 112051, 臺灣"
+    "coord_match": "文林北路, 文林里, 北投區, 臺北市, 石牌次分區, 112051, 臺灣"
    },
    "price_min": {
     "price": 320,
@@ -1505,11 +1505,11 @@
     "branch": "南港",
     "climb": true
    },
-   "lat": 25.0537828,
-   "lng": 121.6034943,
+   "lat": 25.0544721,
+   "lng": 121.5941981,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市南港區南港路二段",
-   "coord_match": "南港路二段, 東明里, 南港區, 三重埔, 臺北市, 115029, 臺灣",
+   "coord_match": "南港路二段, 西新里, 南港區, 臺北市, 新庄仔次分區, 11551, 臺灣",
    "price_min": {
     "price": 280,
     "item": "平日下午 12:00–18:00",
@@ -2345,11 +2345,11 @@
     ],
     "climb": false
    },
-   "lat": 25.0520056,
-   "lng": 121.5984458,
+   "lat": 25.0532343,
+   "lng": 121.6066976,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市南港區市民大道八段",
-   "coord_match": "市民大道八段, 東明里, 南港區, 潭美, 臺北市, 11573, 臺灣",
+   "coord_match": "市民大道八段, 南港里, 南港區, 三重埔, 臺北市, 三重埔次分區, 115011, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -2658,11 +2658,11 @@
     "branch": "士林",
     "climb": false
    },
-   "lat": 25.0904048,
-   "lng": 121.5174523,
+   "lat": 25.0820317,
+   "lng": 121.5231471,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市士林區承德路四段",
-   "coord_match": "承德路四段, 後港里, 士林區, 社子, 臺北市, 11169, 臺灣",
+   "coord_match": "承德路四段, 承德里, 士林區, 臺北市, 後港次分區, 111013, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -2973,11 +2973,11 @@
     "branch": "大稻埕",
     "climb": false
    },
-   "lat": 25.0593569,
-   "lng": 121.509465,
+   "lat": 25.0553267,
+   "lng": 121.5100443,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市大同區迪化街一段",
-   "coord_match": "迪化街一段, 大有里, 大同區, 大稻埕, 臺北市, 10347, 臺灣",
+   "coord_match": "迪化街一段, 迪化街商圈, 永樂里, 大同區, 大稻埕, 臺北市, 延平次分區, 103003, 臺灣",
    "price_min": {
     "price": 250,
     "item": "入場（平日）",
@@ -3178,14 +3178,14 @@
      "leisure": "sports_centre",
      "sport": "climbing"
     },
-    "dist_to_address_m": 188
+    "dist_to_address_m": 938
    },
    "coord_check": {
-    "lat": 25.1104056,
-    "lng": 121.5305186,
+    "lat": 25.1163267,
+    "lng": 121.5341003,
     "coord_source": "nominatim:road",
     "coord_query": "臺北市士林區忠誠路二段",
-    "coord_match": "忠誠路二段, 三玉里, 士林區, 蘭雅, 臺北市, 11147, 臺灣"
+    "coord_match": "忠誠路二段, 三玉里, 士林區, 臺北市, 天母次分區, 11153, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -3324,11 +3324,11 @@
     "branch": "Y17",
     "climb": true
    },
-   "lat": 25.0258171,
-   "lng": 121.5050536,
+   "lat": 25.0287349,
+   "lng": 121.5022181,
    "coord_source": "nominatim:place",
    "coord_query": "臺北市青年局",
-   "coord_match": "信義藥局, 青年路30巷, 青年國宅, 新和里, 萬華區, 東園, 臺北市, 10877, 臺灣",
+   "coord_match": "莒光新城, 新忠里, 萬華區, 臺北市, 青年次分區, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -3484,11 +3484,11 @@
     ],
     "climb": true
    },
-   "lat": 25.07848,
-   "lng": 121.57493,
+   "lat": 25.0782061,
+   "lng": 121.5751367,
    "coord_source": "nominatim:place",
    "coord_query": "臺北市內湖運動中心",
-   "coord_match": "內湖運動中心, 洲子街, 港墘里, 內湖區, 下塔悠, 臺北市, 114064, 臺灣",
+   "coord_match": "內湖運動中心, 12, 洲子街, 港墘里, 內湖區, 臺北市, 西湖次分區, 114, 臺灣",
    "price_min": {
     "price": 50,
     "item": "室內抱石區",
@@ -3638,11 +3638,11 @@
     ],
     "climb": false
    },
-   "lat": 25.0722598,
-   "lng": 121.5807431,
+   "lat": 25.0785344,
+   "lng": 121.5701591,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市內湖區瑞光路",
-   "coord_match": "瑞光路, 寶湖里, 內湖區, 潭美, 臺北市, 114062, 臺灣",
+   "coord_match": "瑞光路, 港墘里, 內湖區, 臺北市, 西湖次分區, 11492, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -4047,11 +4047,11 @@
     ],
     "climb": false
    },
-   "lat": 25.028615,
-   "lng": 121.4214809,
+   "lat": 25.0272598,
+   "lng": 121.41831,
    "coord_source": "nominatim:road",
    "coord_query": "新北市新莊區中正路",
-   "coord_match": "中正路, 丹鳳里, 新莊區, 營盤, 新北市, 242092, 臺灣",
+   "coord_match": "中正路, 新莊區富國里四鄰, 復國里, 新莊區, 三角埔, 新北市, 242060, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5064,14 +5064,14 @@
      "sport": "climbing",
      "website": "https://linktr.ee/babopapak"
     },
-    "dist_to_address_m": 112
+    "dist_to_address_m": 946
    },
    "coord_check": {
-    "lat": 24.802636,
-    "lng": 120.977812,
+    "lat": 24.7984035,
+    "lng": 120.9709915,
     "coord_source": "nominatim:road",
     "coord_query": "新竹市東區南大路",
-    "coord_match": "南大路, 公園里, 東區, 新竹市, 300, 臺灣"
+    "coord_match": "南大路, 頂竹里, 東區, 新竹市, 300033, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -5500,11 +5500,11 @@
     ],
     "climb": false
    },
-   "lat": 24.1305135,
-   "lng": 120.6301049,
+   "lat": 24.1433262,
+   "lng": 120.6340715,
    "coord_source": "nominatim:road",
    "coord_query": "臺中市南屯區永春東七路",
-   "coord_match": "永春東七路, 鎮平里, 南屯區, 楓樹脚, 臺中市, 408004, 臺灣",
+   "coord_match": "永春東七路, 永定里, 南屯區, 田心, 臺中市, 408474, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5701,11 +5701,11 @@
     ],
     "climb": false
    },
-   "lat": 24.1418589,
-   "lng": 120.6943029,
+   "lat": 24.1504232,
+   "lng": 120.6944403,
    "coord_source": "nominatim:road",
    "coord_query": "臺中市東區進化路",
-   "coord_match": "進化路, 干城里, 東區, 臺中市, 401, 臺灣",
+   "coord_match": "進化路, 合作里, 東區, 臺中市, 401, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5879,11 +5879,11 @@
     ],
     "climb": false
    },
-   "lat": 23.4817347,
-   "lng": 120.4212021,
+   "lat": 23.4865423,
+   "lng": 120.405562,
    "coord_source": "nominatim:road",
    "coord_query": "嘉義市西區高鐵大道",
-   "coord_match": "高鐵大道, 港坪里, 西區, 北社尾, 嘉義市, 600, 臺灣",
+   "coord_match": "高鐵大道, 大溪里, 西區, 南新里, 嘉義市, 嘉義縣, 612, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -6653,8 +6653,8 @@
     ],
     "climb": false
    },
-   "lat": 22.6866861,
-   "lng": 120.305458,
+   "lat": 22.688055,
+   "lng": 120.3061588,
    "coord_source": "nominatim:road",
    "coord_query": "高雄市左營區站前北路",
    "coord_match": "站前北路, 海光二村, 尾北里, 左營區, 高雄市, 813, 臺灣",
@@ -6781,11 +6781,11 @@
     ],
     "climb": false
    },
-   "lat": 22.6766101,
-   "lng": 120.2995524,
+   "lat": 22.6806503,
+   "lng": 120.3029807,
    "coord_source": "nominatim:road",
    "coord_query": "高雄市左營區正德路",
-   "coord_match": "政德路, 華夏新村, 新下里, 左營區, 高雄市, 813, 臺灣",
+   "coord_match": "政德路, 新光里, 左營區, 高雄市, 813, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
