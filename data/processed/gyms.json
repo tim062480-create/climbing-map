@@ -1,6 +1,6 @@
 {
  "_說明": "由 src/enrich.py 產生，不要手動改；要改資料請改 data/manual/gyms_seed.json 或 data/raw/sources.csv",
- "generated": "2026-12-28 06:18",
+ "generated": "2027-01-01 15:47",
  "checked": "2026-10-24",
  "osm_ok": true,
  "sources": {
@@ -572,14 +572,14 @@
      "opening_hours": "Mo-Th 10:00-23:00; Fr-Su 09:00-21:00",
      "phone": "+886 225218233"
     },
-    "dist_to_address_m": 367
+    "dist_to_address_m": 368
    },
    "coord_check": {
-    "lat": 25.0536505,
-    "lng": 121.5226356,
+    "lat": 25.0536414,
+    "lng": 121.5227443,
     "coord_source": "nominatim:road",
     "coord_query": "臺北市中山區中山北路二段",
-    "coord_match": "中山北路二段, 民安里, 中山區, 南西商圈, 臺北市, 林森次分區, 10450, 臺灣"
+    "coord_match": "中山北路二段, 康樂里, 中山區, 南西商圈, 臺北市, 林森次分區, 10450, 臺灣"
    },
    "price_min": {
     "price": 250,
@@ -2345,11 +2345,11 @@
     ],
     "climb": false
    },
-   "lat": 25.0522238,
-   "lng": 121.600459,
+   "lat": 25.0517418,
+   "lng": 121.5967679,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市南港區市民大道八段",
-   "coord_match": "市民大道八段, 新光里, 南港區, 臺北市, 新庄仔次分區, 115029, 臺灣",
+   "coord_match": "市民大道八段, 東明里, 南港區, 臺北市, 新庄仔次分區, 11558, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -2658,11 +2658,11 @@
     "branch": "士林",
     "climb": false
    },
-   "lat": 25.0801913,
-   "lng": 121.5221982,
+   "lat": 25.0866934,
+   "lng": 121.522978,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市士林區承德路四段",
-   "coord_match": "承德路四段, 明勝里, 士林區, 臺北市, 後港次分區, 111054, 臺灣",
+   "coord_match": "承德路四段, 義信里, 士林區, 臺北市, 街上次分區, 111052, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": null,
@@ -2979,11 +2979,11 @@
     "branch": "大稻埕",
     "climb": false
    },
-   "lat": 25.0553267,
-   "lng": 121.5100443,
+   "lat": 25.0593569,
+   "lng": 121.509465,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市大同區迪化街一段",
-   "coord_match": "迪化街一段, 迪化街商圈, 永樂里, 大同區, 大稻埕, 臺北市, 延平次分區, 103003, 臺灣",
+   "coord_match": "迪化街一段, 大有里, 大同區, 大稻埕, 臺北市, 延平次分區, 10347, 臺灣",
    "price_min": {
     "price": 250,
     "item": "入場（平日）",
@@ -3490,11 +3490,11 @@
     ],
     "climb": true
    },
-   "lat": 25.0772658,
-   "lng": 121.5755896,
+   "lat": 25.0782061,
+   "lng": 121.5751367,
    "coord_source": "nominatim:place",
    "coord_query": "臺北市內湖運動中心",
-   "coord_match": "內湖運動中心, 港墘路, 港墘里, 內湖區, 臺北市, 西湖次分區, 114063, 臺灣",
+   "coord_match": "內湖運動中心, 12, 洲子街, 港墘里, 內湖區, 臺北市, 西湖次分區, 114, 臺灣",
    "price_min": {
     "price": 50,
     "item": "室內抱石區",
@@ -3644,11 +3644,11 @@
     ],
     "climb": false
    },
-   "lat": 25.0722598,
-   "lng": 121.5807431,
+   "lat": 25.0785344,
+   "lng": 121.5701591,
    "coord_source": "nominatim:road",
    "coord_query": "臺北市內湖區瑞光路",
-   "coord_match": "瑞光路, 寶湖里, 內湖區, 臺北市, 灣仔次分區, 114062, 臺灣",
+   "coord_match": "瑞光路, 港墘里, 內湖區, 臺北市, 西湖次分區, 11492, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -4054,11 +4054,11 @@
     ],
     "climb": false
    },
-   "lat": 25.0388633,
-   "lng": 121.4604515,
+   "lat": 25.024183,
+   "lng": 121.4159092,
    "coord_source": "nominatim:road",
    "coord_query": "新北市新莊區中正路",
-   "coord_match": "中正路, 文明里, 新莊區, 新庄(海山口), 新北市, 24214, 臺灣",
+   "coord_match": "中正路, 雙鳳里, 新莊區, 三角埔, 新北市, 242046, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5075,14 +5075,14 @@
      "sport": "climbing",
      "website": "https://linktr.ee/babopapak"
     },
-    "dist_to_address_m": 1998
+    "dist_to_address_m": 1412
    },
    "coord_check": {
-    "lat": 24.7894074,
-    "lng": 120.9660941,
+    "lat": 24.7960352,
+    "lng": 120.9671836,
     "coord_source": "nominatim:road",
     "coord_query": "新竹市東區南大路",
-    "coord_match": "南大路, 光鎮里, 東區, 新竹市, 300035, 臺灣"
+    "coord_match": "南大路, 新興里, 東區, 新竹市, 300036, 臺灣"
    },
    "price_min": null,
    "price_day": null,
@@ -5219,11 +5219,11 @@
     "branch": "西屯",
     "climb": false
    },
-   "lat": 24.1935504,
-   "lng": 120.6430687,
+   "lat": 24.1971111,
+   "lng": 120.6502876,
    "coord_source": "nominatim:road",
    "coord_query": "臺中市西屯區環中路二段",
-   "coord_match": "環中路二段, 廣福里, 西屯區, 水湳經貿園區, 臺中市, 40721, 臺灣",
+   "coord_match": "環中路二段, 港尾里, 西屯區, 水湳經貿園區, 臺中市, 407012, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5511,11 +5511,11 @@
     ],
     "climb": false
    },
-   "lat": 24.1490602,
-   "lng": 120.6335374,
+   "lat": 24.1433262,
+   "lng": 120.6340715,
    "coord_source": "nominatim:road",
    "coord_query": "臺中市南屯區永春東七路",
-   "coord_match": "永春東七路, 三和里, 南屯區, 田心, 臺中市, 408404, 臺灣",
+   "coord_match": "永春東七路, 永定里, 南屯區, 田心, 臺中市, 408474, 臺灣",
    "price_min": null,
    "price_day": null,
    "open_hours": {
@@ -5712,8 +5712,8 @@
     ],
     "climb": false
    },
-   "lat": 24.1534537,
-   "lng": 120.6944303,
+   "lat": 24.1534551,
+   "lng": 120.6943557,
    "coord_source": "nominatim:road",
    "coord_query": "臺中市東區進化路",
    "coord_match": "進化路, 錦村里, 北區, 臺中市, 404, 臺灣",
@@ -6665,8 +6665,8 @@
     ],
     "climb": false
    },
-   "lat": 22.6866861,
-   "lng": 120.305458,
+   "lat": 22.688055,
+   "lng": 120.3061588,
    "coord_source": "nominatim:road",
    "coord_query": "高雄市左營區站前北路",
    "coord_match": "站前北路, 海光二村, 尾北里, 左營區, 高雄市, 813, 臺灣",
@@ -7573,8 +7573,8 @@
     ],
     "climb": true
    },
-   "lat": 22.7741584,
-   "lng": 121.0965638,
+   "lat": 22.7745057,
+   "lng": 121.0877917,
    "coord_source": "nominatim:road",
    "coord_query": "臺東縣臺東市中興路四段",
    "coord_match": "中興路四段, 披山新村, 豐田里, 臺東市, 臺東縣, 950, 臺灣",
